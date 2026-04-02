@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Code/DL/Projects/dl-vehicle-damage-detection/notebooks/mlruns/1/models/m-b6a56d34b0154e04aaac9bcec3236c54/artifacts
+flavors:
+  python_function:
+    config:
+      device: null
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pytorch
+    pickle_module_name: mlflow.pytorch.pickle_module
+    python_version: 3.10.11
+  pytorch:
+    code: null
+    model_data: data
+    pytorch_version: 2.9.1+cpu
+mlflow_version: 3.8.1
+model_id: m-b6a56d34b0154e04aaac9bcec3236c54
+model_size_bytes: 102878721
+model_uuid: m-b6a56d34b0154e04aaac9bcec3236c54
+prompts: null
+run_id: b8b56de7f5f94ebc8e5395f62113cd8b
+utc_time_created: '2026-01-21 22:37:07.410627'
